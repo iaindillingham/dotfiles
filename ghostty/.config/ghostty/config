@@ -1,0 +1,11 @@
+command = /opt/homebrew/bin/tmux new-session -A -s main
+cursor-style = block
+cursor-style-blink = false
+font-size = 16
+key-remap = right_alt=left_ctrl
+macos-option-as-alt = true
+macos-titlebar-proxy-icon = hidden
+shell-integration-features = no-cursor,ssh-terminfo,ssh-env
+theme = Nvim Dark
+window-padding-x = 4
+window-padding-y = 2

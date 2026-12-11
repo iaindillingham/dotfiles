@@ -1,0 +1,15 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR --export BAT_THEME:ansi
+SETUVAR --export EDITOR:nvim
+SETUVAR --export FZF_DEFAULT_COMMAND:rg\x1e\x2d\x2dfiles
+SETUVAR --export FZF_DEFAULT_OPTS:\x2d\x2dpopup\x2090\x25
+SETUVAR --export HOMEBREW_BUNDLE_NO_LOCK:1
+SETUVAR --export HOMEBREW_NO_EMOJI:1
+SETUVAR --export PAGER:most
+SETUVAR --export PIP_REQUIRE_VIRTUALENV:1
+SETUVAR --export PYTHONDONTWRITEBYTECODE:1
+SETUVAR --export VIRTUAL_ENV_DISABLE_PROMPT:1
+SETUVAR __fish_initialized:4300
+SETUVAR fish_greeting:\x1d
+SETUVAR fish_user_paths:/opt/homebrew/opt/gawk/libexec/gnubin\x1e/opt/homebrew/opt/fzf/bin\x1e/opt/homebrew/opt/sqlite/bin\x1e/opt/homebrew/opt/coreutils/libexec/gnubin\x1e/opt/homebrew/opt/findutils/libexec/gnubin\x1e/opt/homebrew/opt/gnu\x2dsed/libexec/gnubin\x1e/opt/homebrew/opt/gnu\x2dtar/libexec/gnubin\x1e/opt/homebrew/opt/gnu\x2dtime/libexec/gnubin\x1e/opt/homebrew/opt/gnu\x2dwhich/libexec/gnubin\x1e/opt/homebrew/opt/grep/libexec/gnubin\x1e/Users/iaindillingham/bin\x1e/Applications/Ghostty\x2eapp/Contents/MacOS
